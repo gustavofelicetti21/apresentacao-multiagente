@@ -1,5 +1,7 @@
-Apresentação multiagente — V6
+# Apresentação IDEIA — V7
 
-Abra index.html no navegador. Todos os slides estão incorporados.
-Vercel: envie index.html para a raiz do repositório (Framework Preset: Other, sem build).
-Setas: navegação; N: notas; F: tela cheia; Home/End: início/fim.
+Site estático e independente. Abra index.html diretamente no navegador.
+
+Vercel: envie index.html ao repositório existente (substituindo a versão anterior). Framework Other, raiz ./, sem build ou dependências.
+
+Controles: setas para navegar, N para notas, F para tela cheia, Home/End para início/fim. Os pontos da barra inferior permitem saltar para um slide. URLs #1 a #10.
